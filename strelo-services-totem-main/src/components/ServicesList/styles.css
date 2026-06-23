@@ -1,0 +1,44 @@
+.container-area {
+  padding: 56px 10px 10px;
+}
+
+.toggle-button-area {
+  display: flex;
+  padding: 0 10px;
+  gap: 10px;
+}
+
+.list-form-area {
+  width: 100%;
+  padding: 10px;
+}
+
+.list-search-input {
+  margin: 15px 10px 0;
+  font-size: 14px;
+}
+
+.list-area {
+  padding: 0 10px 10px;
+  width: 100%;
+  max-width: 100%;
+  overflow: auto;
+  font-size: 14px;
+}
+
+.list-item-area:not(.list-item-area:last-child) {
+  border-bottom: 2px solid var(--gray300);
+}
+
+.list-item-image {
+  margin-right: 16px;
+  border-radius: 50%;
+}
+
+.list-item-area span {
+  font-weight: 600;
+}
+
+.list-item-area p {
+  color: var(--black600);
+}

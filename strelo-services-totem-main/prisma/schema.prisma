@@ -1,0 +1,41 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model MenuItems {
+  id              String @id @default(auto()) @map("_id") @db.ObjectId
+  label           String
+  ref             String
+  icon            String
+  backgroundColor String
+  textColor       String
+
+  @@map("menu_items")
+}
+
+model Entities {
+    id                String @id @default(auto()) @map("_id") @db.ObjectId
+    name              String
+    slug              String
+    logo              String
+    coverImage        String?
+    segment           Segment
+    serviceCategories String[]
+    address           String
+    openingHours      String
+    phone             String
+    mapLink           String?
+
+  @@map("entities")
+}
+
+enum Segment {
+  RESTAURANT
+  STORE
+  SERVICE
+} 
